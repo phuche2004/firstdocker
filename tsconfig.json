@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES6", // Cho phép biên dịch code TypeScript sang kiểu ES6
+    "module": "commonjs", // CommonJS là tiêu chuẩn được sử dụng trong Node.js để làm việc với các module
+    "removeComments": true, // Xóa comments khi biên dịch sang file .js
+    "esModuleInterop": true
+  }
+}
+
+
+
+
+// {
+//   "compilerOptions": {
+//     "target": "ES6",
+//     "module": "commonjs",
+//     "lib": ["ES6"],
+//     "outDir": "./dist",
+//     "rootDir": "./",
+//     "removeComments": true,
+//     "esModuleInterop": true,
+//     "allowSyntheticDefaultImports": true,
+//     "strict": false,
+//     "skipLibCheck": true,
+//     "forceConsistentCasingInFileNames": true,
+//     "resolveJsonModule": true,
+//     "moduleResolution": "node",
+//     "typeRoots": ["./node_modules/@types"]
+//   },
+//   "include": ["**/*.ts"],
+//   "exclude": ["node_modules"]
+// }
